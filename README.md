@@ -11,8 +11,8 @@ This includes:
 - Joel (https://joelmathewsssss.vercel.app/)
 - Mikael (https://mikael.codes/)
 - Selena
-- William (https://wcagas.com)
-- William K
+- William C (https://wcagas.com)
+- William K (https://www.wkang.ca/)
 - Zac
 
 It'll feature our personal websites, links, group pictures, projects and more!
